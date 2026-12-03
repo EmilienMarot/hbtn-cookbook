@@ -1,6 +1,7 @@
 # My cookbook
 
-Recipes I can cook without burning the kitchen down.
+Recipes that take under an hour.
+Recipes my family asks for twice.
 
 ## Recipes
 
